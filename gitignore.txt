@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.venv/
+# regenerable caches / quick smoke-test outputs
+fedkg_maint/data/azure/.arrays_cache.npz
+fedkg_maint/results/*_quick*
+fedkg_maint/results/figures_quick/
+fedkg_maint/results/models*/
