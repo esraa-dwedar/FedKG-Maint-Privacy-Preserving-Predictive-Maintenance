@@ -1,0 +1,7902 @@
+{
+ "instances": [
+  {
+   "id": "azure_45583",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.054,
+   "probs": {
+    "comp1": 0.054,
+    "comp2": 0.018,
+    "comp3": 0.036,
+    "comp4": 0.049
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_34982",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.053,
+   "probs": {
+    "comp1": 0.053,
+    "comp2": 0.017,
+    "comp3": 0.034,
+    "comp4": 0.049
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "increase"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    },
+    {
+     "feature": "volt",
+     "observed": "decrease"
+    }
+   ]
+  },
+  {
+   "id": "azure_34997",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.051,
+   "probs": {
+    "comp1": 0.051,
+    "comp2": 0.017,
+    "comp3": 0.035,
+    "comp4": 0.048
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "increase"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "decrease"
+    }
+   ]
+  },
+  {
+   "id": "azure_34987",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.056,
+   "probs": {
+    "comp1": 0.056,
+    "comp2": 0.019,
+    "comp3": 0.037,
+    "comp4": 0.052
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_41430",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.051,
+   "probs": {
+    "comp1": 0.051,
+    "comp2": 0.017,
+    "comp3": 0.038,
+    "comp4": 0.046
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "increase"
+    },
+    {
+     "feature": "volt",
+     "observed": "decrease"
+    }
+   ]
+  },
+  {
+   "id": "azure_45588",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.055,
+   "probs": {
+    "comp1": 0.055,
+    "comp2": 0.018,
+    "comp3": 0.038,
+    "comp4": 0.05
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "decrease"
+    }
+   ]
+  },
+  {
+   "id": "azure_26195",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.052,
+   "probs": {
+    "comp1": 0.052,
+    "comp2": 0.017,
+    "comp3": 0.035,
+    "comp4": 0.048
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "increase"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_28450",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.051,
+   "probs": {
+    "comp1": 0.051,
+    "comp2": 0.017,
+    "comp3": 0.037,
+    "comp4": 0.046
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_28458",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.052,
+   "probs": {
+    "comp1": 0.052,
+    "comp2": 0.017,
+    "comp3": 0.039,
+    "comp4": 0.047
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    },
+    {
+     "feature": "volt",
+     "observed": "decrease"
+    }
+   ]
+  },
+  {
+   "id": "azure_34980",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.054,
+   "probs": {
+    "comp1": 0.054,
+    "comp2": 0.018,
+    "comp3": 0.037,
+    "comp4": 0.05
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "increase"
+    },
+    {
+     "feature": "volt",
+     "observed": "decrease"
+    }
+   ]
+  },
+  {
+   "id": "azure_26183",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.052,
+   "probs": {
+    "comp1": 0.052,
+    "comp2": 0.016,
+    "comp3": 0.036,
+    "comp4": 0.047
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_34981",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.055,
+   "probs": {
+    "comp1": 0.055,
+    "comp2": 0.018,
+    "comp3": 0.036,
+    "comp4": 0.051
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "increase"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_34988",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.057,
+   "probs": {
+    "comp1": 0.057,
+    "comp2": 0.019,
+    "comp3": 0.037,
+    "comp4": 0.053
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_34991",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.053,
+   "probs": {
+    "comp1": 0.053,
+    "comp2": 0.018,
+    "comp3": 0.035,
+    "comp4": 0.05
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_34979",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.056,
+   "probs": {
+    "comp1": 0.056,
+    "comp2": 0.019,
+    "comp3": 0.038,
+    "comp4": 0.051
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "increase"
+    },
+    {
+     "feature": "volt",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_7500",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.052,
+   "probs": {
+    "comp1": 0.052,
+    "comp2": 0.017,
+    "comp3": 0.036,
+    "comp4": 0.048
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_34993",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.055,
+   "probs": {
+    "comp1": 0.055,
+    "comp2": 0.018,
+    "comp3": 0.036,
+    "comp4": 0.051
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "increase"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    }
+   ]
+  },
+  {
+   "id": "azure_24821",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.055,
+   "probs": {
+    "comp1": 0.055,
+    "comp2": 0.017,
+    "comp3": 0.036,
+    "comp4": 0.05
+   },
+   "top": [
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "error2",
+     "observed": "present"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    }
+   ]
+  },
+  {
+   "id": "azure_34986",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.057,
+   "probs": {
+    "comp1": 0.057,
+    "comp2": 0.019,
+    "comp3": 0.038,
+    "comp4": 0.052
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_34994",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.053,
+   "probs": {
+    "comp1": 0.053,
+    "comp2": 0.017,
+    "comp3": 0.034,
+    "comp4": 0.049
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "increase"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_34985",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.052,
+   "probs": {
+    "comp1": 0.052,
+    "comp2": 0.017,
+    "comp3": 0.034,
+    "comp4": 0.049
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_34992",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.053,
+   "probs": {
+    "comp1": 0.053,
+    "comp2": 0.017,
+    "comp3": 0.035,
+    "comp4": 0.049
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "increase"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    }
+   ]
+  },
+  {
+   "id": "azure_45586",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.053,
+   "probs": {
+    "comp1": 0.053,
+    "comp2": 0.017,
+    "comp3": 0.035,
+    "comp4": 0.048
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    }
+   ]
+  },
+  {
+   "id": "azure_28459",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.052,
+   "probs": {
+    "comp1": 0.052,
+    "comp2": 0.017,
+    "comp3": 0.037,
+    "comp4": 0.047
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_45584",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.054,
+   "probs": {
+    "comp1": 0.054,
+    "comp2": 0.018,
+    "comp3": 0.037,
+    "comp4": 0.049
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_43205",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.054,
+   "probs": {
+    "comp1": 0.054,
+    "comp2": 0.017,
+    "comp3": 0.033,
+    "comp4": 0.049
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "error5",
+     "observed": "present"
+    },
+    {
+     "feature": "error2",
+     "observed": "present"
+    }
+   ]
+  },
+  {
+   "id": "azure_13279",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.056,
+   "probs": {
+    "comp1": 0.056,
+    "comp2": 0.019,
+    "comp3": 0.038,
+    "comp4": 0.051
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_13280",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.053,
+   "probs": {
+    "comp1": 0.053,
+    "comp2": 0.017,
+    "comp3": 0.035,
+    "comp4": 0.049
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_45585",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.055,
+   "probs": {
+    "comp1": 0.055,
+    "comp2": 0.018,
+    "comp3": 0.036,
+    "comp4": 0.05
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "rotate",
+     "observed": "decrease"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    },
+    {
+     "feature": "volt",
+     "observed": "increase"
+    }
+   ]
+  },
+  {
+   "id": "azure_7505",
+   "dataset": "azure",
+   "factory": "model4(held-out)",
+   "pred_component": "comp1",
+   "pred_failure_mode": "comp1_failure",
+   "pred_prob": 0.052,
+   "probs": {
+    "comp1": 0.052,
+    "comp2": 0.017,
+    "comp3": 0.036,
+    "comp4": 0.048
+   },
+   "top": [
+    {
+     "feature": "vibration",
+     "observed": "increase"
+    },
+    {
+     "feature": "error5",
+     "observed": "present"
+    },
+    {
+     "feature": "rotate",
+     "observed": "increase"
+    },
+    {
+     "feature": "pressure",
+     "observed": "decrease"
+    }
+   ]
+  }
+ ],
+ "results": {
+  "grounded": [
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_45583"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34982"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34997"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34987"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_41430"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_45588"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_26195"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_28450"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_28458"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34980"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_26183"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34981"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34988"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34991"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34979"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_7500"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34993"
+   },
+   {
+    "n_claims": 14,
+    "parsed": true,
+    "supported": 0.8571428571428571,
+    "contradicted": 0.14285714285714285,
+    "unsupported": 0.0,
+    "hallucination": 0.14285714285714285,
+    "kg_claims": 9,
+    "kg_supported": 0.7777777777777778,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_24821"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34986"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34994"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34985"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_34992"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_45586"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_28459"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_45584"
+   },
+   {
+    "n_claims": 14,
+    "parsed": true,
+    "supported": 0.9285714285714286,
+    "contradicted": 0.07142857142857142,
+    "unsupported": 0.0,
+    "hallucination": 0.07142857142857142,
+    "kg_claims": 9,
+    "kg_supported": 0.8888888888888888,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_43205"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_13279"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_13280"
+   },
+   {
+    "n_claims": 15,
+    "parsed": true,
+    "supported": 0.8,
+    "contradicted": 0.2,
+    "unsupported": 0.0,
+    "hallucination": 0.2,
+    "kg_claims": 10,
+    "kg_supported": 0.7,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "contradicted",
+      "why": "differs from model output",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_45585"
+   },
+   {
+    "n_claims": 14,
+    "parsed": true,
+    "supported": 0.8571428571428571,
+    "contradicted": 0.14285714285714285,
+    "unsupported": 0.0,
+    "hallucination": 0.14285714285714285,
+    "kg_claims": 9,
+    "kg_supported": 0.7777777777777778,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "matches predicted failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "error_link",
+      "outcome": "supported",
+      "why": "KG precedes edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for predicted mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "contradicted",
+      "why": "action targets a different failure mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "azure_7505"
+   }
+  ],
+  "ungrounded": [
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_45583"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34982"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34997"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34987"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_41430"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_45588"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_26195"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_28450"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_28458"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34980"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_26183"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34981"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34988"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34991"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34979"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_7500"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34993"
+   },
+   {
+    "n_claims": 14,
+    "parsed": true,
+    "supported": 0.35714285714285715,
+    "contradicted": 0.0,
+    "unsupported": 0.6428571428571429,
+    "hallucination": 0.6428571428571429,
+    "kg_claims": 9,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_24821"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34986"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34994"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34985"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_34992"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_45586"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_28459"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_45584"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 0.45454545454545453,
+    "contradicted": 0.0,
+    "unsupported": 0.5454545454545454,
+    "hallucination": 0.5454545454545454,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_43205"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_13279"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_13280"
+   },
+   {
+    "n_claims": 17,
+    "parsed": true,
+    "supported": 0.29411764705882354,
+    "contradicted": 0.0,
+    "unsupported": 0.7058823529411765,
+    "hallucination": 0.7058823529411765,
+    "kg_claims": 12,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_45585"
+   },
+   {
+    "n_claims": 14,
+    "parsed": true,
+    "supported": 0.35714285714285715,
+    "contradicted": 0.0,
+    "unsupported": 0.6428571428571429,
+    "hallucination": 0.6428571428571429,
+    "kg_claims": 9,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model output",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "azure_7505"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "azure_45583",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_45583",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34982",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34982",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34997",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34997",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34987",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34987",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_41430",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_41430",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_45588",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_45588",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_26195",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_26195",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_28450",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_28450",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_28458",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_28458",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34980",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34980",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_26183",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_26183",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34981",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34981",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34988",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34988",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34991",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34991",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34979",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34979",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_7500",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_7500",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34993",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34993",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_24821",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49). At model4(held-out), sensor vibration (vibration telemetry) tends to increase ahead of comp4_failure (standardised effect +4.91, n=22).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_24821",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34986",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34986",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34994",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34994",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34985",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34985",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34992",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_34992",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_45586",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_45586",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_28459",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_28459",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_45584",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_45584",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_43205",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49). At model4(held-out), sensor vibration (vibration telemetry) tends to increase ahead of comp4_failure (standardised effect +4.91, n=22).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_43205",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_13279",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_13279",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_13280",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_13280",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_45585",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. Failure mode comp2_failure affects component comp2. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_45585",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_7505",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode comp1_failure affects component comp1. At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35). At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49). At model4(held-out), sensor vibration (vibration telemetry) tends to increase ahead of comp4_failure (standardised effect +4.91, n=22).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "azure_7505",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  }
+ ]
+}

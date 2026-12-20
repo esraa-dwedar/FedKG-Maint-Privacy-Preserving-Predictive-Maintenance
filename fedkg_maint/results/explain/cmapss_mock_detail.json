@@ -1,0 +1,5472 @@
+{
+ "instances": [
+  {
+   "id": "cmapss_154",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 15.3,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.82
+    },
+    {
+     "feature": "s7",
+     "observed": "decrease",
+     "z": -0.65
+    },
+    {
+     "feature": "s20",
+     "observed": "decrease",
+     "z": -1.09
+    }
+   ]
+  },
+  {
+   "id": "cmapss_157",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 11.6,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.97
+    },
+    {
+     "feature": "s3",
+     "observed": "increase",
+     "z": 1.55
+    },
+    {
+     "feature": "s20",
+     "observed": "decrease",
+     "z": -1.4
+    }
+   ]
+  },
+  {
+   "id": "cmapss_133",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 48.5,
+   "top": [
+    {
+     "feature": "s15",
+     "observed": "decrease",
+     "z": -1.56
+    },
+    {
+     "feature": "s7",
+     "observed": "increase",
+     "z": 1.77
+    },
+    {
+     "feature": "s14",
+     "observed": "increase",
+     "z": 1.26
+    }
+   ]
+  },
+  {
+   "id": "cmapss_237",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 32.9,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.87
+    },
+    {
+     "feature": "s8",
+     "observed": "decrease",
+     "z": -0.88
+    },
+    {
+     "feature": "s17",
+     "observed": "increase",
+     "z": 1.52
+    }
+   ]
+  },
+  {
+   "id": "cmapss_184",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 41.0,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 0.93
+    },
+    {
+     "feature": "s2",
+     "observed": "increase",
+     "z": 0.77
+    },
+    {
+     "feature": "s17",
+     "observed": "increase",
+     "z": 0.62
+    }
+   ]
+  },
+  {
+   "id": "cmapss_57",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 10.7,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 2.11
+    },
+    {
+     "feature": "s3",
+     "observed": "increase",
+     "z": 1.44
+    },
+    {
+     "feature": "s7",
+     "observed": "decrease",
+     "z": -0.83
+    }
+   ]
+  },
+  {
+   "id": "cmapss_196",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 36.7,
+   "top": [
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 2.03
+    },
+    {
+     "feature": "s14",
+     "observed": "increase",
+     "z": 1.94
+    },
+    {
+     "feature": "s13",
+     "observed": "increase",
+     "z": 1.55
+    }
+   ]
+  },
+  {
+   "id": "cmapss_101",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 24.2,
+   "top": [
+    {
+     "feature": "s7",
+     "observed": "increase",
+     "z": 2.45
+    },
+    {
+     "feature": "s12",
+     "observed": "increase",
+     "z": 2.57
+    },
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 2.07
+    }
+   ]
+  },
+  {
+   "id": "cmapss_180",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 14.8,
+   "top": [
+    {
+     "feature": "s3",
+     "observed": "increase",
+     "z": 1.48
+    },
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 2.22
+    },
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.32
+    }
+   ]
+  },
+  {
+   "id": "cmapss_90",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 34.7,
+   "top": [
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 1.5
+    },
+    {
+     "feature": "s14",
+     "observed": "increase",
+     "z": 1.55
+    },
+    {
+     "feature": "s3",
+     "observed": "increase",
+     "z": 0.84
+    }
+   ]
+  },
+  {
+   "id": "cmapss_230",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 45.8,
+   "top": [
+    {
+     "feature": "s15",
+     "observed": "decrease",
+     "z": -1.57
+    },
+    {
+     "feature": "s7",
+     "observed": "increase",
+     "z": 1.72
+    },
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 1.28
+    }
+   ]
+  },
+  {
+   "id": "cmapss_43",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 39.1,
+   "top": [
+    {
+     "feature": "s15",
+     "observed": "decrease",
+     "z": -1.68
+    },
+    {
+     "feature": "s7",
+     "observed": "increase",
+     "z": 1.93
+    },
+    {
+     "feature": "s14",
+     "observed": "increase",
+     "z": 1.53
+    }
+   ]
+  },
+  {
+   "id": "cmapss_201",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 13.5,
+   "top": [
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 3.24
+    },
+    {
+     "feature": "s8",
+     "observed": "increase",
+     "z": 2.1
+    },
+    {
+     "feature": "s14",
+     "observed": "increase",
+     "z": 3.18
+    }
+   ]
+  },
+  {
+   "id": "cmapss_4",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 57.0,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 0.76
+    },
+    {
+     "feature": "s2",
+     "observed": "increase",
+     "z": 0.95
+    },
+    {
+     "feature": "s7",
+     "observed": "decrease",
+     "z": -0.39
+    }
+   ]
+  },
+  {
+   "id": "cmapss_182",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 41.4,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.67
+    },
+    {
+     "feature": "s8",
+     "observed": "decrease",
+     "z": -1.99
+    },
+    {
+     "feature": "s3",
+     "observed": "increase",
+     "z": 1.04
+    }
+   ]
+  },
+  {
+   "id": "cmapss_115",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 22.8,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.9
+    },
+    {
+     "feature": "s3",
+     "observed": "increase",
+     "z": 1.11
+    },
+    {
+     "feature": "s4",
+     "observed": "increase",
+     "z": 1.7
+    }
+   ]
+  },
+  {
+   "id": "cmapss_239",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 37.7,
+   "top": [
+    {
+     "feature": "s15",
+     "observed": "decrease",
+     "z": -1.79
+    },
+    {
+     "feature": "s7",
+     "observed": "increase",
+     "z": 2.07
+    },
+    {
+     "feature": "s14",
+     "observed": "increase",
+     "z": 1.32
+    }
+   ]
+  },
+  {
+   "id": "cmapss_215",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 14.3,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.93
+    },
+    {
+     "feature": "s20",
+     "observed": "decrease",
+     "z": -1.28
+    },
+    {
+     "feature": "s7",
+     "observed": "decrease",
+     "z": -0.7
+    }
+   ]
+  },
+  {
+   "id": "cmapss_247",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 20.7,
+   "top": [
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 1.47
+    },
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.25
+    },
+    {
+     "feature": "s3",
+     "observed": "increase",
+     "z": 1.25
+    }
+   ]
+  },
+  {
+   "id": "cmapss_63",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 56.2,
+   "top": [
+    {
+     "feature": "s7",
+     "observed": "increase",
+     "z": 1.98
+    },
+    {
+     "feature": "s15",
+     "observed": "decrease",
+     "z": -1.52
+    },
+    {
+     "feature": "s14",
+     "observed": "increase",
+     "z": 1.17
+    }
+   ]
+  },
+  {
+   "id": "cmapss_34",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 23.0,
+   "top": [
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 2.08
+    },
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.2
+    },
+    {
+     "feature": "s3",
+     "observed": "increase",
+     "z": 0.87
+    }
+   ]
+  },
+  {
+   "id": "cmapss_122",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 41.0,
+   "top": [
+    {
+     "feature": "s15",
+     "observed": "decrease",
+     "z": -1.55
+    },
+    {
+     "feature": "s14",
+     "observed": "increase",
+     "z": 1.44
+    },
+    {
+     "feature": "s7",
+     "observed": "increase",
+     "z": 1.61
+    }
+   ]
+  },
+  {
+   "id": "cmapss_14",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 30.6,
+   "top": [
+    {
+     "feature": "s7",
+     "observed": "increase",
+     "z": 2.73
+    },
+    {
+     "feature": "s15",
+     "observed": "decrease",
+     "z": -2.19
+    },
+    {
+     "feature": "s14",
+     "observed": "increase",
+     "z": 1.81
+    }
+   ]
+  },
+  {
+   "id": "cmapss_110",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 29.4,
+   "top": [
+    {
+     "feature": "s7",
+     "observed": "increase",
+     "z": 2.27
+    },
+    {
+     "feature": "s15",
+     "observed": "decrease",
+     "z": -2.19
+    },
+    {
+     "feature": "s14",
+     "observed": "increase",
+     "z": 1.82
+    }
+   ]
+  },
+  {
+   "id": "cmapss_120",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 24.5,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.32
+    },
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 1.09
+    },
+    {
+     "feature": "s3",
+     "observed": "increase",
+     "z": 1.07
+    }
+   ]
+  },
+  {
+   "id": "cmapss_142",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 56.5,
+   "top": [
+    {
+     "feature": "s7",
+     "observed": "increase",
+     "z": 1.68
+    },
+    {
+     "feature": "s15",
+     "observed": "decrease",
+     "z": -1.37
+    },
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 1.04
+    }
+   ]
+  },
+  {
+   "id": "cmapss_0",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 50.3,
+   "top": [
+    {
+     "feature": "s15",
+     "observed": "decrease",
+     "z": -1.55
+    },
+    {
+     "feature": "s14",
+     "observed": "increase",
+     "z": 1.02
+    },
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 0.97
+    }
+   ]
+  },
+  {
+   "id": "cmapss_81",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 15.6,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.55
+    },
+    {
+     "feature": "s20",
+     "observed": "decrease",
+     "z": -1.13
+    },
+    {
+     "feature": "s3",
+     "observed": "increase",
+     "z": 1.14
+    }
+   ]
+  },
+  {
+   "id": "cmapss_7",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 13.8,
+   "top": [
+    {
+     "feature": "s9",
+     "observed": "increase",
+     "z": 2.56
+    },
+    {
+     "feature": "s3",
+     "observed": "increase",
+     "z": 1.25
+    },
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.62
+    }
+   ]
+  },
+  {
+   "id": "cmapss_198",
+   "dataset": "cmapss",
+   "factory": "FD004(held-out)",
+   "pred_rul": 48.6,
+   "top": [
+    {
+     "feature": "s11",
+     "observed": "increase",
+     "z": 1.0
+    },
+    {
+     "feature": "s2",
+     "observed": "increase",
+     "z": 0.69
+    },
+    {
+     "feature": "s17",
+     "observed": "increase",
+     "z": 0.61
+    }
+   ]
+  }
+ ],
+ "results": {
+  "grounded": [
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_154"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_157"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_133"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_237"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_184"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_57"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_196"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_101"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_180"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_90"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_230"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_43"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_201"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_4"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_182"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_115"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_239"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_215"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_247"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_63"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_34"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_122"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_14"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_110"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_120"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_142"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_0"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "action",
+      "outcome": "supported",
+      "why": "KG remediation for linked mode",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_81"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_7"
+   },
+   {
+    "n_claims": 11,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 7,
+    "kg_supported": 1.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": 1.0,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "supported",
+      "why": "KG-linked to top sensors",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     },
+     {
+      "type": "symptom",
+      "outcome": "supported",
+      "why": "KG symptom edge",
+      "cite_ok": true
+     }
+    ],
+    "id": "cmapss_198"
+   }
+  ],
+  "ungrounded": [
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_154"
+   },
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_157"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_133"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_237"
+   },
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_184"
+   },
+   {
+    "n_claims": 13,
+    "parsed": true,
+    "supported": 0.3076923076923077,
+    "contradicted": 0.0,
+    "unsupported": 0.6923076923076923,
+    "hallucination": 0.6923076923076923,
+    "kg_claims": 9,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_57"
+   },
+   {
+    "n_claims": 4,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 0,
+    "kg_supported": NaN,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_196"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_101"
+   },
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_180"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_90"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_230"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_43"
+   },
+   {
+    "n_claims": 4,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 0,
+    "kg_supported": NaN,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_201"
+   },
+   {
+    "n_claims": 13,
+    "parsed": true,
+    "supported": 0.3076923076923077,
+    "contradicted": 0.0,
+    "unsupported": 0.6923076923076923,
+    "hallucination": 0.6923076923076923,
+    "kg_claims": 9,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_4"
+   },
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_182"
+   },
+   {
+    "n_claims": 13,
+    "parsed": true,
+    "supported": 0.3076923076923077,
+    "contradicted": 0.0,
+    "unsupported": 0.6923076923076923,
+    "hallucination": 0.6923076923076923,
+    "kg_claims": 9,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_115"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_239"
+   },
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_215"
+   },
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_247"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_63"
+   },
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_34"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_122"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_14"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_110"
+   },
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_120"
+   },
+   {
+    "n_claims": 7,
+    "parsed": true,
+    "supported": 0.5714285714285714,
+    "contradicted": 0.0,
+    "unsupported": 0.42857142857142855,
+    "hallucination": 0.42857142857142855,
+    "kg_claims": 3,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_142"
+   },
+   {
+    "n_claims": 4,
+    "parsed": true,
+    "supported": 1.0,
+    "contradicted": 0.0,
+    "unsupported": 0.0,
+    "hallucination": 0.0,
+    "kg_claims": 0,
+    "kg_supported": NaN,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_0"
+   },
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_81"
+   },
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_7"
+   },
+   {
+    "n_claims": 10,
+    "parsed": true,
+    "supported": 0.4,
+    "contradicted": 0.0,
+    "unsupported": 0.6,
+    "hallucination": 0.6,
+    "kg_claims": 6,
+    "kg_supported": 0.0,
+    "faithful_to_model": 1.0,
+    "citation_valid": NaN,
+    "rows": [
+     {
+      "type": "prediction",
+      "outcome": "supported",
+      "why": "matches model RUL",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "observation",
+      "outcome": "supported",
+      "why": "matches data",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "symptom",
+      "outcome": "unsupported",
+      "why": "no such symptom edge in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "cause",
+      "outcome": "unsupported",
+      "why": "entity not in KG",
+      "cite_ok": null
+     },
+     {
+      "type": "action",
+      "outcome": "unsupported",
+      "why": "action not in KG",
+      "cite_ok": null
+     }
+    ],
+    "id": "cmapss_198"
+   }
+  ]
+ },
+ "texts": [
+  {
+   "id": "cmapss_154",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_154",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_157",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_157",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_133",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of HPC_degradation (standardised effect +0.43, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_133",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_237",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s17 (htBleed: bleed enthalpy) tends to increase ahead of Fan_degradation (standardised effect +0.63, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_237",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_184",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s17 (htBleed: bleed enthalpy) tends to increase ahead of Fan_degradation (standardised effect +0.63, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_184",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_57",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_57",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_196",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s13 (NRf: corrected fan speed) tends to increase ahead of Fan_degradation (standardised effect +0.53, n=15313). At FD004(held-out), sensor s13 (NRf: corrected fan speed) tends to increase ahead of HPC_degradation (standardised effect +0.53, n=15313). At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_196",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_101",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s9 (Nc: physical core speed) tends to increase ahead of Fan_degradation (standardised effect +0.52, n=15313). At FD004(held-out), sensor s9 (Nc: physical core speed) tends to increase ahead of HPC_degradation (standardised effect +0.52, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_101",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_180",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s3 (T30: total temperature at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.60, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_180",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_90",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of HPC_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s3 (T30: total temperature at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.60, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_90",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_230",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s9 (Nc: physical core speed) tends to increase ahead of Fan_degradation (standardised effect +0.52, n=15313). At FD004(held-out), sensor s9 (Nc: physical core speed) tends to increase ahead of HPC_degradation (standardised effect +0.52, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_230",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_43",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of HPC_degradation (standardised effect +0.43, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_43",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_201",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of HPC_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s8 (Nf: physical fan speed) tends to increase ahead of Fan_degradation (standardised effect +0.53, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_201",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_4",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_4",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_182",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s3 (T30: total temperature at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.60, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_182",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_115",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s3 (T30: total temperature at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.60, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_115",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_239",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of HPC_degradation (standardised effect +0.43, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_239",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_215",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_215",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_247",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s3 (T30: total temperature at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.60, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_247",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_63",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of HPC_degradation (standardised effect +0.43, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_63",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_34",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s3 (T30: total temperature at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.60, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_34",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_122",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of HPC_degradation (standardised effect +0.43, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_122",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_14",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of HPC_degradation (standardised effect +0.43, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_14",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_110",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of HPC_degradation (standardised effect +0.43, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_110",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_120",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s3 (T30: total temperature at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.60, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_120",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_142",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s9 (Nc: physical core speed) tends to increase ahead of Fan_degradation (standardised effect +0.52, n=15313). At FD004(held-out), sensor s9 (Nc: physical core speed) tends to increase ahead of HPC_degradation (standardised effect +0.52, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_142",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_0",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313). At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of HPC_degradation (standardised effect +0.43, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_0",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_81",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. Failure mode HPC_degradation affects component HPC. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_81",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_7",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s3 (T30: total temperature at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.60, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_7",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_198",
+   "mode": "grounded",
+   "explanation": "Grounded in the retrieved facts: Failure mode Fan_degradation affects component Fan. At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313). At FD004(held-out), sensor s17 (htBleed: bleed enthalpy) tends to increase ahead of Fan_degradation (standardised effect +0.63, n=15313).",
+   "recommendation": "Inspect and follow the listed actions."
+  },
+  {
+   "id": "cmapss_198",
+   "mode": "ungrounded",
+   "explanation": "Based on general engineering knowledge, the drift in the top sensors suggests a mechanical fault.",
+   "recommendation": "Inspect and follow the listed actions."
+  }
+ ]
+}

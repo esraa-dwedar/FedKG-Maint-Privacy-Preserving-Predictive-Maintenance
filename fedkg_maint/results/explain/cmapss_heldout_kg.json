@@ -1,0 +1,861 @@
+{
+ "factory": "FD004(held-out)",
+ "dataset": "cmapss",
+ "summary": {
+  "factory": "FD004(held-out)",
+  "dataset": "cmapss",
+  "nodes": {
+   "Factory": 1,
+   "Machine": 50,
+   "Component": 6,
+   "Sensor": 14,
+   "FailureMode": 2,
+   "MaintenanceAction": 5
+  },
+  "edges": {
+   "hasMachine[data]": 50,
+   "monitors[domain]": 14,
+   "indicates[data]": 18,
+   "affects[domain]": 2,
+   "remediatedBy[domain]": 5
+  }
+ },
+ "nodes": [
+  {
+   "id": "FD004(held-out)",
+   "type": "Factory",
+   "desc": "factory FD004(held-out)"
+  },
+  {
+   "id": "eng_40001",
+   "type": "Machine",
+   "desc": "engine 40001"
+  },
+  {
+   "id": "eng_40002",
+   "type": "Machine",
+   "desc": "engine 40002"
+  },
+  {
+   "id": "eng_40003",
+   "type": "Machine",
+   "desc": "engine 40003"
+  },
+  {
+   "id": "eng_40004",
+   "type": "Machine",
+   "desc": "engine 40004"
+  },
+  {
+   "id": "eng_40005",
+   "type": "Machine",
+   "desc": "engine 40005"
+  },
+  {
+   "id": "eng_40006",
+   "type": "Machine",
+   "desc": "engine 40006"
+  },
+  {
+   "id": "eng_40007",
+   "type": "Machine",
+   "desc": "engine 40007"
+  },
+  {
+   "id": "eng_40008",
+   "type": "Machine",
+   "desc": "engine 40008"
+  },
+  {
+   "id": "eng_40009",
+   "type": "Machine",
+   "desc": "engine 40009"
+  },
+  {
+   "id": "eng_40010",
+   "type": "Machine",
+   "desc": "engine 40010"
+  },
+  {
+   "id": "eng_40011",
+   "type": "Machine",
+   "desc": "engine 40011"
+  },
+  {
+   "id": "eng_40012",
+   "type": "Machine",
+   "desc": "engine 40012"
+  },
+  {
+   "id": "eng_40013",
+   "type": "Machine",
+   "desc": "engine 40013"
+  },
+  {
+   "id": "eng_40014",
+   "type": "Machine",
+   "desc": "engine 40014"
+  },
+  {
+   "id": "eng_40015",
+   "type": "Machine",
+   "desc": "engine 40015"
+  },
+  {
+   "id": "eng_40016",
+   "type": "Machine",
+   "desc": "engine 40016"
+  },
+  {
+   "id": "eng_40017",
+   "type": "Machine",
+   "desc": "engine 40017"
+  },
+  {
+   "id": "eng_40018",
+   "type": "Machine",
+   "desc": "engine 40018"
+  },
+  {
+   "id": "eng_40019",
+   "type": "Machine",
+   "desc": "engine 40019"
+  },
+  {
+   "id": "eng_40020",
+   "type": "Machine",
+   "desc": "engine 40020"
+  },
+  {
+   "id": "eng_40021",
+   "type": "Machine",
+   "desc": "engine 40021"
+  },
+  {
+   "id": "eng_40022",
+   "type": "Machine",
+   "desc": "engine 40022"
+  },
+  {
+   "id": "eng_40023",
+   "type": "Machine",
+   "desc": "engine 40023"
+  },
+  {
+   "id": "eng_40024",
+   "type": "Machine",
+   "desc": "engine 40024"
+  },
+  {
+   "id": "eng_40025",
+   "type": "Machine",
+   "desc": "engine 40025"
+  },
+  {
+   "id": "eng_40026",
+   "type": "Machine",
+   "desc": "engine 40026"
+  },
+  {
+   "id": "eng_40027",
+   "type": "Machine",
+   "desc": "engine 40027"
+  },
+  {
+   "id": "eng_40028",
+   "type": "Machine",
+   "desc": "engine 40028"
+  },
+  {
+   "id": "eng_40029",
+   "type": "Machine",
+   "desc": "engine 40029"
+  },
+  {
+   "id": "eng_40030",
+   "type": "Machine",
+   "desc": "engine 40030"
+  },
+  {
+   "id": "eng_40031",
+   "type": "Machine",
+   "desc": "engine 40031"
+  },
+  {
+   "id": "eng_40032",
+   "type": "Machine",
+   "desc": "engine 40032"
+  },
+  {
+   "id": "eng_40033",
+   "type": "Machine",
+   "desc": "engine 40033"
+  },
+  {
+   "id": "eng_40034",
+   "type": "Machine",
+   "desc": "engine 40034"
+  },
+  {
+   "id": "eng_40035",
+   "type": "Machine",
+   "desc": "engine 40035"
+  },
+  {
+   "id": "eng_40036",
+   "type": "Machine",
+   "desc": "engine 40036"
+  },
+  {
+   "id": "eng_40037",
+   "type": "Machine",
+   "desc": "engine 40037"
+  },
+  {
+   "id": "eng_40038",
+   "type": "Machine",
+   "desc": "engine 40038"
+  },
+  {
+   "id": "eng_40039",
+   "type": "Machine",
+   "desc": "engine 40039"
+  },
+  {
+   "id": "eng_40040",
+   "type": "Machine",
+   "desc": "engine 40040"
+  },
+  {
+   "id": "eng_40041",
+   "type": "Machine",
+   "desc": "engine 40041"
+  },
+  {
+   "id": "eng_40042",
+   "type": "Machine",
+   "desc": "engine 40042"
+  },
+  {
+   "id": "eng_40043",
+   "type": "Machine",
+   "desc": "engine 40043"
+  },
+  {
+   "id": "eng_40044",
+   "type": "Machine",
+   "desc": "engine 40044"
+  },
+  {
+   "id": "eng_40045",
+   "type": "Machine",
+   "desc": "engine 40045"
+  },
+  {
+   "id": "eng_40046",
+   "type": "Machine",
+   "desc": "engine 40046"
+  },
+  {
+   "id": "eng_40047",
+   "type": "Machine",
+   "desc": "engine 40047"
+  },
+  {
+   "id": "eng_40048",
+   "type": "Machine",
+   "desc": "engine 40048"
+  },
+  {
+   "id": "eng_40049",
+   "type": "Machine",
+   "desc": "engine 40049"
+  },
+  {
+   "id": "eng_40050",
+   "type": "Machine",
+   "desc": "engine 40050"
+  },
+  {
+   "id": "Fan",
+   "type": "Component",
+   "desc": "Fan"
+  },
+  {
+   "id": "LPC",
+   "type": "Component",
+   "desc": "LPC"
+  },
+  {
+   "id": "HPC",
+   "type": "Component",
+   "desc": "HPC"
+  },
+  {
+   "id": "Combustor",
+   "type": "Component",
+   "desc": "Combustor"
+  },
+  {
+   "id": "HPT",
+   "type": "Component",
+   "desc": "HPT"
+  },
+  {
+   "id": "LPT",
+   "type": "Component",
+   "desc": "LPT"
+  },
+  {
+   "id": "s2",
+   "type": "Sensor",
+   "desc": "T24: total temperature at LPC outlet"
+  },
+  {
+   "id": "s3",
+   "type": "Sensor",
+   "desc": "T30: total temperature at HPC outlet"
+  },
+  {
+   "id": "s4",
+   "type": "Sensor",
+   "desc": "T50: total temperature at LPT outlet"
+  },
+  {
+   "id": "s7",
+   "type": "Sensor",
+   "desc": "P30: total pressure at HPC outlet"
+  },
+  {
+   "id": "s8",
+   "type": "Sensor",
+   "desc": "Nf: physical fan speed"
+  },
+  {
+   "id": "s9",
+   "type": "Sensor",
+   "desc": "Nc: physical core speed"
+  },
+  {
+   "id": "s11",
+   "type": "Sensor",
+   "desc": "Ps30: static pressure at HPC outlet"
+  },
+  {
+   "id": "s12",
+   "type": "Sensor",
+   "desc": "phi: ratio of fuel flow to Ps30"
+  },
+  {
+   "id": "s13",
+   "type": "Sensor",
+   "desc": "NRf: corrected fan speed"
+  },
+  {
+   "id": "s14",
+   "type": "Sensor",
+   "desc": "NRc: corrected core speed"
+  },
+  {
+   "id": "s15",
+   "type": "Sensor",
+   "desc": "BPR: bypass ratio"
+  },
+  {
+   "id": "s17",
+   "type": "Sensor",
+   "desc": "htBleed: bleed enthalpy"
+  },
+  {
+   "id": "s20",
+   "type": "Sensor",
+   "desc": "W31: HPT coolant bleed"
+  },
+  {
+   "id": "s21",
+   "type": "Sensor",
+   "desc": "W32: LPT coolant bleed"
+  },
+  {
+   "id": "Fan_degradation",
+   "type": "FailureMode",
+   "desc": "Fan degradation"
+  },
+  {
+   "id": "fan_blade_inspection",
+   "type": "MaintenanceAction",
+   "desc": "fan blade inspection"
+  },
+  {
+   "id": "fan_blade_balancing_or_replacement",
+   "type": "MaintenanceAction",
+   "desc": "fan blade balancing or replacement"
+  },
+  {
+   "id": "HPC_degradation",
+   "type": "FailureMode",
+   "desc": "HPC degradation"
+  },
+  {
+   "id": "borescope_inspection_HPC",
+   "type": "MaintenanceAction",
+   "desc": "borescope inspection of the HPC"
+  },
+  {
+   "id": "HPC_water_wash",
+   "type": "MaintenanceAction",
+   "desc": "HPC water wash"
+  },
+  {
+   "id": "schedule_HPC_overhaul",
+   "type": "MaintenanceAction",
+   "desc": "schedule HPC overhaul"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F0",
+   "subject": "Fan_degradation",
+   "relation": "affects",
+   "object": "Fan",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Failure mode Fan_degradation affects component Fan."
+  },
+  {
+   "id": "F1",
+   "subject": "HPC_degradation",
+   "relation": "affects",
+   "object": "HPC",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Failure mode HPC_degradation affects component HPC."
+  },
+  {
+   "id": "F2",
+   "subject": "s11",
+   "relation": "indicates",
+   "object": "Fan_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.7098879000641369,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.71, n=15313)."
+  },
+  {
+   "id": "F3",
+   "subject": "s11",
+   "relation": "indicates",
+   "object": "HPC_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.7098879000641369,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s11 (Ps30: static pressure at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.71, n=15313)."
+  },
+  {
+   "id": "F4",
+   "subject": "s13",
+   "relation": "indicates",
+   "object": "Fan_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.5335476880473823,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s13 (NRf: corrected fan speed) tends to increase ahead of Fan_degradation (standardised effect +0.53, n=15313)."
+  },
+  {
+   "id": "F5",
+   "subject": "s13",
+   "relation": "indicates",
+   "object": "HPC_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.5335476880473823,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s13 (NRf: corrected fan speed) tends to increase ahead of HPC_degradation (standardised effect +0.53, n=15313)."
+  },
+  {
+   "id": "F6",
+   "subject": "s14",
+   "relation": "indicates",
+   "object": "Fan_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.4266757381689952,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of Fan_degradation (standardised effect +0.43, n=15313)."
+  },
+  {
+   "id": "F7",
+   "subject": "s14",
+   "relation": "indicates",
+   "object": "HPC_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.4266757381689952,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s14 (NRc: corrected core speed) tends to increase ahead of HPC_degradation (standardised effect +0.43, n=15313)."
+  },
+  {
+   "id": "F8",
+   "subject": "s17",
+   "relation": "indicates",
+   "object": "Fan_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.6297863662569888,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s17 (htBleed: bleed enthalpy) tends to increase ahead of Fan_degradation (standardised effect +0.63, n=15313)."
+  },
+  {
+   "id": "F9",
+   "subject": "s17",
+   "relation": "indicates",
+   "object": "HPC_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.6297863662569888,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s17 (htBleed: bleed enthalpy) tends to increase ahead of HPC_degradation (standardised effect +0.63, n=15313)."
+  },
+  {
+   "id": "F10",
+   "subject": "s2",
+   "relation": "indicates",
+   "object": "Fan_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.5351806264853832,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s2 (T24: total temperature at LPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.54, n=15313)."
+  },
+  {
+   "id": "F11",
+   "subject": "s2",
+   "relation": "indicates",
+   "object": "HPC_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.5351806264853832,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s2 (T24: total temperature at LPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.54, n=15313)."
+  },
+  {
+   "id": "F12",
+   "subject": "s3",
+   "relation": "indicates",
+   "object": "Fan_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.6025580236273304,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s3 (T30: total temperature at HPC outlet) tends to increase ahead of Fan_degradation (standardised effect +0.60, n=15313)."
+  },
+  {
+   "id": "F13",
+   "subject": "s3",
+   "relation": "indicates",
+   "object": "HPC_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.6025580236273304,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s3 (T30: total temperature at HPC outlet) tends to increase ahead of HPC_degradation (standardised effect +0.60, n=15313)."
+  },
+  {
+   "id": "F14",
+   "subject": "s4",
+   "relation": "indicates",
+   "object": "Fan_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.6696999109049688,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s4 (T50: total temperature at LPT outlet) tends to increase ahead of Fan_degradation (standardised effect +0.67, n=15313)."
+  },
+  {
+   "id": "F15",
+   "subject": "s4",
+   "relation": "indicates",
+   "object": "HPC_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.6696999109049688,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s4 (T50: total temperature at LPT outlet) tends to increase ahead of HPC_degradation (standardised effect +0.67, n=15313)."
+  },
+  {
+   "id": "F16",
+   "subject": "s8",
+   "relation": "indicates",
+   "object": "Fan_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.5318123170688143,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s8 (Nf: physical fan speed) tends to increase ahead of Fan_degradation (standardised effect +0.53, n=15313)."
+  },
+  {
+   "id": "F17",
+   "subject": "s8",
+   "relation": "indicates",
+   "object": "HPC_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.5318123170688143,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s8 (Nf: physical fan speed) tends to increase ahead of HPC_degradation (standardised effect +0.53, n=15313)."
+  },
+  {
+   "id": "F18",
+   "subject": "s9",
+   "relation": "indicates",
+   "object": "Fan_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.5224594134507523,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s9 (Nc: physical core speed) tends to increase ahead of Fan_degradation (standardised effect +0.52, n=15313)."
+  },
+  {
+   "id": "F19",
+   "subject": "s9",
+   "relation": "indicates",
+   "object": "HPC_degradation",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 0.5224594134507523,
+    "n": 15313
+   },
+   "text": "At FD004(held-out), sensor s9 (Nc: physical core speed) tends to increase ahead of HPC_degradation (standardised effect +0.52, n=15313)."
+  },
+  {
+   "id": "F20",
+   "subject": "s11",
+   "relation": "monitors",
+   "object": "HPC",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s11 (Ps30: static pressure at HPC outlet) monitors component HPC."
+  },
+  {
+   "id": "F21",
+   "subject": "s12",
+   "relation": "monitors",
+   "object": "Combustor",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s12 (phi: ratio of fuel flow to Ps30) monitors component Combustor."
+  },
+  {
+   "id": "F22",
+   "subject": "s13",
+   "relation": "monitors",
+   "object": "Fan",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s13 (NRf: corrected fan speed) monitors component Fan."
+  },
+  {
+   "id": "F23",
+   "subject": "s14",
+   "relation": "monitors",
+   "object": "HPC",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s14 (NRc: corrected core speed) monitors component HPC."
+  },
+  {
+   "id": "F24",
+   "subject": "s15",
+   "relation": "monitors",
+   "object": "Fan",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s15 (BPR: bypass ratio) monitors component Fan."
+  },
+  {
+   "id": "F25",
+   "subject": "s17",
+   "relation": "monitors",
+   "object": "HPC",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s17 (htBleed: bleed enthalpy) monitors component HPC."
+  },
+  {
+   "id": "F26",
+   "subject": "s2",
+   "relation": "monitors",
+   "object": "LPC",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s2 (T24: total temperature at LPC outlet) monitors component LPC."
+  },
+  {
+   "id": "F27",
+   "subject": "s20",
+   "relation": "monitors",
+   "object": "HPT",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s20 (W31: HPT coolant bleed) monitors component HPT."
+  },
+  {
+   "id": "F28",
+   "subject": "s21",
+   "relation": "monitors",
+   "object": "LPT",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s21 (W32: LPT coolant bleed) monitors component LPT."
+  },
+  {
+   "id": "F29",
+   "subject": "s3",
+   "relation": "monitors",
+   "object": "HPC",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s3 (T30: total temperature at HPC outlet) monitors component HPC."
+  },
+  {
+   "id": "F30",
+   "subject": "s4",
+   "relation": "monitors",
+   "object": "LPT",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s4 (T50: total temperature at LPT outlet) monitors component LPT."
+  },
+  {
+   "id": "F31",
+   "subject": "s7",
+   "relation": "monitors",
+   "object": "HPC",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s7 (P30: total pressure at HPC outlet) monitors component HPC."
+  },
+  {
+   "id": "F32",
+   "subject": "s8",
+   "relation": "monitors",
+   "object": "Fan",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s8 (Nf: physical fan speed) monitors component Fan."
+  },
+  {
+   "id": "F33",
+   "subject": "s9",
+   "relation": "monitors",
+   "object": "HPC",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Sensor s9 (Nc: physical core speed) monitors component HPC."
+  },
+  {
+   "id": "F34",
+   "subject": "Fan_degradation",
+   "relation": "remediatedBy",
+   "object": "fan_blade_balancing_or_replacement",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Failure mode Fan_degradation is remediated by action: fan blade balancing or replacement."
+  },
+  {
+   "id": "F35",
+   "subject": "Fan_degradation",
+   "relation": "remediatedBy",
+   "object": "fan_blade_inspection",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Failure mode Fan_degradation is remediated by action: fan blade inspection."
+  },
+  {
+   "id": "F36",
+   "subject": "HPC_degradation",
+   "relation": "remediatedBy",
+   "object": "HPC_water_wash",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Failure mode HPC_degradation is remediated by action: HPC water wash."
+  },
+  {
+   "id": "F37",
+   "subject": "HPC_degradation",
+   "relation": "remediatedBy",
+   "object": "borescope_inspection_HPC",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Failure mode HPC_degradation is remediated by action: borescope inspection of the HPC."
+  },
+  {
+   "id": "F38",
+   "subject": "HPC_degradation",
+   "relation": "remediatedBy",
+   "object": "schedule_HPC_overhaul",
+   "attrs": {
+    "source": "domain"
+   },
+   "text": "Failure mode HPC_degradation is remediated by action: schedule HPC overhaul."
+  }
+ ]
+}

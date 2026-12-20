@@ -1,0 +1,493 @@
+{
+ "factory": "model4(held-out)",
+ "dataset": "azure",
+ "summary": {
+  "factory": "model4(held-out)",
+  "dataset": "azure",
+  "nodes": {
+   "Factory": 1,
+   "Machine": 32,
+   "Component": 4,
+   "Sensor": 4,
+   "ErrorCode": 5,
+   "FailureMode": 3,
+   "MaintenanceAction": 3
+  },
+  "edges": {
+   "hasMachine[data]": 32,
+   "hasComponent[data]": 128,
+   "indicates[data]": 4,
+   "precedes[data]": 4,
+   "affects[data]": 3,
+   "remediatedBy[data]": 3
+  }
+ },
+ "nodes": [
+  {
+   "id": "model4(held-out)",
+   "type": "Factory",
+   "desc": "factory model4(held-out)"
+  },
+  {
+   "id": "machine_2",
+   "type": "Machine",
+   "desc": "machine 2",
+   "age": 7.0
+  },
+  {
+   "id": "machine_9",
+   "type": "Machine",
+   "desc": "machine 9",
+   "age": 7.0
+  },
+  {
+   "id": "machine_25",
+   "type": "Machine",
+   "desc": "machine 25",
+   "age": 16.0
+  },
+  {
+   "id": "machine_28",
+   "type": "Machine",
+   "desc": "machine 28",
+   "age": 1.0
+  },
+  {
+   "id": "machine_29",
+   "type": "Machine",
+   "desc": "machine 29",
+   "age": 3.0
+  },
+  {
+   "id": "machine_32",
+   "type": "Machine",
+   "desc": "machine 32",
+   "age": 15.0
+  },
+  {
+   "id": "machine_34",
+   "type": "Machine",
+   "desc": "machine 34",
+   "age": 10.0
+  },
+  {
+   "id": "machine_36",
+   "type": "Machine",
+   "desc": "machine 36",
+   "age": 5.0
+  },
+  {
+   "id": "machine_38",
+   "type": "Machine",
+   "desc": "machine 38",
+   "age": 15.0
+  },
+  {
+   "id": "machine_39",
+   "type": "Machine",
+   "desc": "machine 39",
+   "age": 0.0
+  },
+  {
+   "id": "machine_41",
+   "type": "Machine",
+   "desc": "machine 41",
+   "age": 9.0
+  },
+  {
+   "id": "machine_44",
+   "type": "Machine",
+   "desc": "machine 44",
+   "age": 7.0
+  },
+  {
+   "id": "machine_46",
+   "type": "Machine",
+   "desc": "machine 46",
+   "age": 10.0
+  },
+  {
+   "id": "machine_48",
+   "type": "Machine",
+   "desc": "machine 48",
+   "age": 10.0
+  },
+  {
+   "id": "machine_50",
+   "type": "Machine",
+   "desc": "machine 50",
+   "age": 4.0
+  },
+  {
+   "id": "machine_51",
+   "type": "Machine",
+   "desc": "machine 51",
+   "age": 19.0
+  },
+  {
+   "id": "machine_57",
+   "type": "Machine",
+   "desc": "machine 57",
+   "age": 10.0
+  },
+  {
+   "id": "machine_60",
+   "type": "Machine",
+   "desc": "machine 60",
+   "age": 3.0
+  },
+  {
+   "id": "machine_61",
+   "type": "Machine",
+   "desc": "machine 61",
+   "age": 2.0
+  },
+  {
+   "id": "machine_62",
+   "type": "Machine",
+   "desc": "machine 62",
+   "age": 20.0
+  },
+  {
+   "id": "machine_63",
+   "type": "Machine",
+   "desc": "machine 63",
+   "age": 14.0
+  },
+  {
+   "id": "machine_66",
+   "type": "Machine",
+   "desc": "machine 66",
+   "age": 6.0
+  },
+  {
+   "id": "machine_67",
+   "type": "Machine",
+   "desc": "machine 67",
+   "age": 14.0
+  },
+  {
+   "id": "machine_72",
+   "type": "Machine",
+   "desc": "machine 72",
+   "age": 2.0
+  },
+  {
+   "id": "machine_74",
+   "type": "Machine",
+   "desc": "machine 74",
+   "age": 4.0
+  },
+  {
+   "id": "machine_77",
+   "type": "Machine",
+   "desc": "machine 77",
+   "age": 12.0
+  },
+  {
+   "id": "machine_78",
+   "type": "Machine",
+   "desc": "machine 78",
+   "age": 19.0
+  },
+  {
+   "id": "machine_81",
+   "type": "Machine",
+   "desc": "machine 81",
+   "age": 1.0
+  },
+  {
+   "id": "machine_83",
+   "type": "Machine",
+   "desc": "machine 83",
+   "age": 18.0
+  },
+  {
+   "id": "machine_88",
+   "type": "Machine",
+   "desc": "machine 88",
+   "age": 14.0
+  },
+  {
+   "id": "machine_91",
+   "type": "Machine",
+   "desc": "machine 91",
+   "age": 17.0
+  },
+  {
+   "id": "machine_100",
+   "type": "Machine",
+   "desc": "machine 100",
+   "age": 5.0
+  },
+  {
+   "id": "comp1",
+   "type": "Component",
+   "desc": "comp1"
+  },
+  {
+   "id": "comp2",
+   "type": "Component",
+   "desc": "comp2"
+  },
+  {
+   "id": "comp3",
+   "type": "Component",
+   "desc": "comp3"
+  },
+  {
+   "id": "comp4",
+   "type": "Component",
+   "desc": "comp4"
+  },
+  {
+   "id": "volt",
+   "type": "Sensor",
+   "desc": "volt telemetry"
+  },
+  {
+   "id": "rotate",
+   "type": "Sensor",
+   "desc": "rotate telemetry"
+  },
+  {
+   "id": "pressure",
+   "type": "Sensor",
+   "desc": "pressure telemetry"
+  },
+  {
+   "id": "vibration",
+   "type": "Sensor",
+   "desc": "vibration telemetry"
+  },
+  {
+   "id": "error1",
+   "type": "ErrorCode",
+   "desc": "error1"
+  },
+  {
+   "id": "error2",
+   "type": "ErrorCode",
+   "desc": "error2"
+  },
+  {
+   "id": "error3",
+   "type": "ErrorCode",
+   "desc": "error3"
+  },
+  {
+   "id": "error4",
+   "type": "ErrorCode",
+   "desc": "error4"
+  },
+  {
+   "id": "error5",
+   "type": "ErrorCode",
+   "desc": "error5"
+  },
+  {
+   "id": "comp1_failure",
+   "type": "FailureMode",
+   "desc": "comp1 failure",
+   "mtbf_days": 183.35135135135135,
+   "n_failures": 37
+  },
+  {
+   "id": "replace_comp1",
+   "type": "MaintenanceAction",
+   "desc": "replace comp1"
+  },
+  {
+   "id": "comp2_failure",
+   "type": "FailureMode",
+   "desc": "comp2 failure",
+   "mtbf_days": 138.44897959183675,
+   "n_failures": 49
+  },
+  {
+   "id": "replace_comp2",
+   "type": "MaintenanceAction",
+   "desc": "replace comp2"
+  },
+  {
+   "id": "comp4_failure",
+   "type": "FailureMode",
+   "desc": "comp4 failure",
+   "mtbf_days": 294.95652173913044,
+   "n_failures": 23
+  },
+  {
+   "id": "replace_comp4",
+   "type": "MaintenanceAction",
+   "desc": "replace comp4"
+  }
+ ],
+ "facts": [
+  {
+   "id": "F0",
+   "subject": "comp1_failure",
+   "relation": "affects",
+   "object": "comp1",
+   "attrs": {
+    "source": "data",
+    "n": 37
+   },
+   "text": "Failure mode comp1_failure affects component comp1."
+  },
+  {
+   "id": "F1",
+   "subject": "comp2_failure",
+   "relation": "affects",
+   "object": "comp2",
+   "attrs": {
+    "source": "data",
+    "n": 49
+   },
+   "text": "Failure mode comp2_failure affects component comp2."
+  },
+  {
+   "id": "F2",
+   "subject": "comp4_failure",
+   "relation": "affects",
+   "object": "comp4",
+   "attrs": {
+    "source": "data",
+    "n": 23
+   },
+   "text": "Failure mode comp4_failure affects component comp4."
+  },
+  {
+   "id": "F3",
+   "subject": "rotate",
+   "relation": "indicates",
+   "object": "comp1_failure",
+   "attrs": {
+    "source": "data",
+    "direction": "decrease",
+    "effect": -0.5133972940395051,
+    "n": 35
+   },
+   "text": "At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp1_failure (standardised effect -0.51, n=35)."
+  },
+  {
+   "id": "F4",
+   "subject": "rotate",
+   "relation": "indicates",
+   "object": "comp2_failure",
+   "attrs": {
+    "source": "data",
+    "direction": "decrease",
+    "effect": -4.701624934288215,
+    "n": 49
+   },
+   "text": "At model4(held-out), sensor rotate (rotate telemetry) tends to decrease ahead of comp2_failure (standardised effect -4.70, n=49)."
+  },
+  {
+   "id": "F5",
+   "subject": "vibration",
+   "relation": "indicates",
+   "object": "comp4_failure",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 4.910513465067102,
+    "n": 22
+   },
+   "text": "At model4(held-out), sensor vibration (vibration telemetry) tends to increase ahead of comp4_failure (standardised effect +4.91, n=22)."
+  },
+  {
+   "id": "F6",
+   "subject": "volt",
+   "relation": "indicates",
+   "object": "comp1_failure",
+   "attrs": {
+    "source": "data",
+    "direction": "increase",
+    "effect": 4.267669521397835,
+    "n": 35
+   },
+   "text": "At model4(held-out), sensor volt (volt telemetry) tends to increase ahead of comp1_failure (standardised effect +4.27, n=35)."
+  },
+  {
+   "id": "F7",
+   "subject": "error1",
+   "relation": "precedes",
+   "object": "comp1_failure",
+   "attrs": {
+    "source": "data",
+    "lift": 20.547945205479454,
+    "n": 35
+   },
+   "text": "At model4(held-out), error code error1 occurs in the 48h before comp1_failure 20.5x more often than at random times (n=35)."
+  },
+  {
+   "id": "F8",
+   "subject": "error2",
+   "relation": "precedes",
+   "object": "comp2_failure",
+   "attrs": {
+    "source": "data",
+    "lift": 19.108280254777068,
+    "n": 49
+   },
+   "text": "At model4(held-out), error code error2 occurs in the 48h before comp2_failure 19.1x more often than at random times (n=49)."
+  },
+  {
+   "id": "F9",
+   "subject": "error3",
+   "relation": "precedes",
+   "object": "comp2_failure",
+   "attrs": {
+    "source": "data",
+    "lift": 21.8978102189781,
+    "n": 49
+   },
+   "text": "At model4(held-out), error code error3 occurs in the 48h before comp2_failure 21.9x more often than at random times (n=49)."
+  },
+  {
+   "id": "F10",
+   "subject": "error5",
+   "relation": "precedes",
+   "object": "comp4_failure",
+   "attrs": {
+    "source": "data",
+    "lift": 52.631578947368425,
+    "n": 22
+   },
+   "text": "At model4(held-out), error code error5 occurs in the 48h before comp4_failure 52.6x more often than at random times (n=22)."
+  },
+  {
+   "id": "F11",
+   "subject": "comp1_failure",
+   "relation": "remediatedBy",
+   "object": "replace_comp1",
+   "attrs": {
+    "source": "data",
+    "support": 1.0
+   },
+   "text": "Failure mode comp1_failure is remediated by action: replace comp1 (applied after 100% of observed cases)."
+  },
+  {
+   "id": "F12",
+   "subject": "comp2_failure",
+   "relation": "remediatedBy",
+   "object": "replace_comp2",
+   "attrs": {
+    "source": "data",
+    "support": 1.0
+   },
+   "text": "Failure mode comp2_failure is remediated by action: replace comp2 (applied after 100% of observed cases)."
+  },
+  {
+   "id": "F13",
+   "subject": "comp4_failure",
+   "relation": "remediatedBy",
+   "object": "replace_comp4",
+   "attrs": {
+    "source": "data",
+    "support": 1.0
+   },
+   "text": "Failure mode comp4_failure is remediated by action: replace comp4 (applied after 100% of observed cases)."
+  }
+ ]
+}

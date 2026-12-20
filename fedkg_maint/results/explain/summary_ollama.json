@@ -1,0 +1,255 @@
+{
+ "llm": "ollama:llama3.2:3b",
+ "datasets": {
+  "cmapss": {
+   "n": 3,
+   "summary": {
+    "grounded": {
+     "supported": {
+      "mean": 0.8196969696969697,
+      "ci95": [
+       0.75,
+       0.9090909090909091
+      ]
+     },
+     "contradicted": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "unsupported": {
+      "mean": 0.1803030303030303,
+      "ci95": [
+       0.0909090909090909,
+       0.25
+      ]
+     },
+     "hallucination": {
+      "mean": 0.1803030303030303,
+      "ci95": [
+       0.0909090909090909,
+       0.25
+      ]
+     },
+     "kg_supported": {
+      "mean": 0.4583333333333333,
+      "ci95": [
+       0.0,
+       0.875
+      ]
+     },
+     "faithful_to_model": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "citation_valid": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "n_claims": {
+      "mean": 6.666666666666667,
+      "ci95": [
+       4.0,
+       11.0
+      ]
+     }
+    },
+    "ungrounded": {
+     "supported": {
+      "mean": 0.6,
+      "ci95": [
+       0.20000000000000004,
+       1.0
+      ]
+     },
+     "contradicted": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "unsupported": {
+      "mean": 0.4000000000000001,
+      "ci95": [
+       0.0,
+       0.8000000000000002
+      ]
+     },
+     "hallucination": {
+      "mean": 0.4000000000000001,
+      "ci95": [
+       0.0,
+       0.8000000000000002
+      ]
+     },
+     "kg_supported": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "faithful_to_model": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "citation_valid": {
+      "mean": null,
+      "ci95": null
+     },
+     "n_claims": {
+      "mean": 8.0,
+      "ci95": [
+       4.0,
+       15.0
+      ]
+     }
+    },
+    "paired_hallucination_grounded_vs_ungrounded": {
+     "n": 3,
+     "mean_diff": -0.21969696969696972,
+     "p": 0.425051160308586,
+     "dz": -0.5737593077383334
+    }
+   },
+   "n_cand": 85
+  },
+  "azure": {
+   "n": 3,
+   "summary": {
+    "grounded": {
+     "supported": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "contradicted": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "unsupported": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "hallucination": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "kg_supported": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "faithful_to_model": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "citation_valid": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "n_claims": {
+      "mean": 3.3333333333333335,
+      "ci95": [
+       3.0,
+       4.0
+      ]
+     }
+    },
+    "ungrounded": {
+     "supported": {
+      "mean": 0.7333333333333334,
+      "ci95": [
+       0.6,
+       1.0
+      ]
+     },
+     "contradicted": {
+      "mean": 0.0,
+      "ci95": [
+       0.0,
+       0.0
+      ]
+     },
+     "unsupported": {
+      "mean": 0.26666666666666666,
+      "ci95": [
+       0.0,
+       0.4000000000000001
+      ]
+     },
+     "hallucination": {
+      "mean": 0.26666666666666666,
+      "ci95": [
+       0.0,
+       0.4000000000000001
+      ]
+     },
+     "kg_supported": {
+      "mean": 0.3333333333333333,
+      "ci95": [
+       0.0,
+       1.0
+      ]
+     },
+     "faithful_to_model": {
+      "mean": 1.0,
+      "ci95": [
+       1.0,
+       1.0
+      ]
+     },
+     "citation_valid": {
+      "mean": null,
+      "ci95": null
+     },
+     "n_claims": {
+      "mean": 5.0,
+      "ci95": [
+       5.0,
+       5.0
+      ]
+     }
+    },
+    "paired_hallucination_grounded_vs_ungrounded": {
+     "n": 3,
+     "mean_diff": -0.26666666666666666,
+     "p": 0.18350341907227397,
+     "dz": -1.1547005383792515
+    }
+   },
+   "n_cand": 3
+  }
+ }
+}
